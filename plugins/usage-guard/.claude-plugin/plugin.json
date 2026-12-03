@@ -1,0 +1,6 @@
+{
+  "name": "usage-guard",
+  "version": "1.1.0",
+  "description": "Keeps Claude token usage lean: long-chat handoff hook with a hard stop at 350k context, model/effort check, and a weekly usage report.",
+  "author": { "name": "Calgary Piano Expressions" }
+}

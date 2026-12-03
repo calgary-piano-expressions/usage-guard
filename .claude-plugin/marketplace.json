@@ -1,0 +1,13 @@
+{
+  "name": "usage-guard-marketplace",
+  "owner": { "name": "Calgary Piano Expressions" },
+  "description": "Keeps Claude token usage lean: long-chat handoff hook with a hard stop, and a weekly usage report.",
+  "plugins": [
+    {
+      "name": "usage-guard",
+      "source": "./plugins/usage-guard",
+      "description": "Long-chat handoff reminders with a hard stop at 350k context, model/effort check, and a weekly token usage report skill.",
+      "category": "productivity"
+    }
+  ]
+}
